@@ -1,0 +1,499 @@
+{
+  "episodes": 3000,
+  "calibrations": 12,
+  "commands_per_calibration": 3,
+  "accepted": 12,
+  "median_relative_error": 0.02344194852874235,
+  "hits": {
+    "nominal": 596,
+    "broken": 22,
+    "shuffled": 49,
+    "transfer": 591,
+    "oracle": 592
+  },
+  "mean_steps": {
+    "nominal": 78.42,
+    "broken": 487.2416666666667,
+    "shuffled": 471.8,
+    "transfer": 87.76,
+    "oracle": 86.775
+  },
+  "panels": [
+    {
+      "nominal": 50,
+      "broken": 18,
+      "shuffled": 0,
+      "transfer": 48,
+      "oracle": 48
+    },
+    {
+      "nominal": 50,
+      "broken": 0,
+      "shuffled": 1,
+      "transfer": 50,
+      "oracle": 50
+    },
+    {
+      "nominal": 49,
+      "broken": 0,
+      "shuffled": 25,
+      "transfer": 49,
+      "oracle": 49
+    },
+    {
+      "nominal": 50,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 50,
+      "oracle": 50
+    },
+    {
+      "nominal": 50,
+      "broken": 0,
+      "shuffled": 10,
+      "transfer": 49,
+      "oracle": 49
+    },
+    {
+      "nominal": 50,
+      "broken": 0,
+      "shuffled": 6,
+      "transfer": 49,
+      "oracle": 49
+    },
+    {
+      "nominal": 50,
+      "broken": 0,
+      "shuffled": 1,
+      "transfer": 50,
+      "oracle": 50
+    },
+    {
+      "nominal": 50,
+      "broken": 1,
+      "shuffled": 0,
+      "transfer": 50,
+      "oracle": 50
+    },
+    {
+      "nominal": 50,
+      "broken": 0,
+      "shuffled": 2,
+      "transfer": 50,
+      "oracle": 50
+    },
+    {
+      "nominal": 49,
+      "broken": 1,
+      "shuffled": 1,
+      "transfer": 49,
+      "oracle": 50
+    },
+    {
+      "nominal": 49,
+      "broken": 2,
+      "shuffled": 2,
+      "transfer": 49,
+      "oracle": 49
+    },
+    {
+      "nominal": 49,
+      "broken": 0,
+      "shuffled": 1,
+      "transfer": 48,
+      "oracle": 48
+    }
+  ],
+  "tasks": {
+    "assembly-v3": {
+      "nominal": 12,
+      "broken": 1,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "basketball-v3": {
+      "nominal": 11,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 10,
+      "oracle": 9
+    },
+    "bin-picking-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "box-close-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "button-press-topdown-v3": {
+      "nominal": 12,
+      "broken": 1,
+      "shuffled": 2,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "button-press-topdown-wall-v3": {
+      "nominal": 12,
+      "broken": 1,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "button-press-v3": {
+      "nominal": 12,
+      "broken": 1,
+      "shuffled": 2,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "button-press-wall-v3": {
+      "nominal": 11,
+      "broken": 0,
+      "shuffled": 2,
+      "transfer": 11,
+      "oracle": 11
+    },
+    "coffee-button-v3": {
+      "nominal": 12,
+      "broken": 2,
+      "shuffled": 4,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "coffee-pull-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "coffee-push-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "dial-turn-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "disassemble-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "door-close-v3": {
+      "nominal": 12,
+      "broken": 1,
+      "shuffled": 2,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "door-lock-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "door-open-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 1,
+      "transfer": 9,
+      "oracle": 9
+    },
+    "door-unlock-v3": {
+      "nominal": 12,
+      "broken": 1,
+      "shuffled": 2,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "drawer-close-v3": {
+      "nominal": 12,
+      "broken": 2,
+      "shuffled": 5,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "drawer-open-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 2,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "faucet-close-v3": {
+      "nominal": 12,
+      "broken": 1,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "faucet-open-v3": {
+      "nominal": 12,
+      "broken": 2,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "hammer-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "hand-insert-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "handle-press-side-v3": {
+      "nominal": 12,
+      "broken": 1,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "handle-press-v3": {
+      "nominal": 12,
+      "broken": 2,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "handle-pull-side-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "handle-pull-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "lever-pull-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "peg-insert-side-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "peg-unplug-side-v3": {
+      "nominal": 11,
+      "broken": 0,
+      "shuffled": 2,
+      "transfer": 11,
+      "oracle": 12
+    },
+    "pick-out-of-hole-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "pick-place-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 2,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "pick-place-wall-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "plate-slide-back-side-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "plate-slide-back-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "plate-slide-side-v3": {
+      "nominal": 12,
+      "broken": 1,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "plate-slide-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 2,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "push-back-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "push-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "push-wall-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "reach-v3": {
+      "nominal": 12,
+      "broken": 1,
+      "shuffled": 2,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "reach-wall-v3": {
+      "nominal": 12,
+      "broken": 1,
+      "shuffled": 2,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "shelf-place-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 11,
+      "oracle": 12
+    },
+    "soccer-v3": {
+      "nominal": 11,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 11,
+      "oracle": 11
+    },
+    "stick-pull-v3": {
+      "nominal": 12,
+      "broken": 1,
+      "shuffled": 0,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "stick-push-v3": {
+      "nominal": 12,
+      "broken": 1,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "sweep-into-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "sweep-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 0,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "window-close-v3": {
+      "nominal": 12,
+      "broken": 1,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    },
+    "window-open-v3": {
+      "nominal": 12,
+      "broken": 0,
+      "shuffled": 1,
+      "transfer": 12,
+      "oracle": 12
+    }
+  },
+  "nominal_to_transfer": {
+    "rescue": 0,
+    "regress": 5,
+    "net": -5,
+    "maps_improved": 0,
+    "map_bootstrap_95_pp": [
+      -1.6666666666666667,
+      -0.16666666666666666
+    ]
+  },
+  "broken_to_transfer": {
+    "rescue": 569,
+    "regress": 0,
+    "net": 569,
+    "maps_improved": 12,
+    "map_bootstrap_95_pp": [
+      88.16666666666667,
+      98.83333333333333
+    ]
+  },
+  "shuffled_to_transfer": {
+    "rescue": 542,
+    "regress": 0,
+    "net": 542,
+    "maps_improved": 12,
+    "map_bootstrap_95_pp": [
+      81.16666666666667,
+      96.83333333333333
+    ]
+  },
+  "oracle_to_transfer": {
+    "rescue": 1,
+    "regress": 2,
+    "net": -1,
+    "maps_improved": 0,
+    "map_bootstrap_95_pp": [
+      -0.5,
+      0.0
+    ]
+  }
+}

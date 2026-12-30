@@ -1,0 +1,5 @@
+# Sensor follow-up, exploratory
+
+The old active method scored 168/256 in the secondary 1 mm condition. Following that observation, choose a settings rule based on known readout noise, no other policy changes. Test it against the same older active method on 512 fresh Fetch seeds (150000–150511) with both 1 and 2 mm standard deviation error per axis per sample. Same sampled directions and noise across settings. Same two switch times and 50-step endpoint as the secondary suite. Include both noise levels. No auto-estimation of sensor accuracy.
+
+For independent position noise s and lag coefficient r, the position combination x[t] − (1+r)x[t−1] + r x[t−2] has noise SD s sqrt(1+(1+r)^2+r^2) per coordinate. Divide by the response gain. Set a discrepancy threshold floor at 4.5 times that SD and raise the probe command to give a nominal displacement of 13 s, capped at .70 and never below .22. These are engineering choices. No Gaussian assumption on contact errors and no theorem of closed-loop convergence.

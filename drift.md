@@ -1,0 +1,3 @@
+# Sensitivity to a mismatch between the two robots
+
+Post hoc descriptive experiment after reading bridge results. Reuse the 12 source measurements and the same 600 targets to isolate the effect of a mismatch. No policy change. On each target only, introduce a fixed extra rotation R after the source's linear command map M and before clipping. Draw a single isotropic unit axis for each of the 12 panels. Repeat at 5, 15, 30 and 60 degrees around this same axis. Keep the zero degree results from bridge, do not count them again. Use native first success within 500 steps. This measures sensitivity of the transferred coefficients alone, not an advantage over a separate uncorrected control at each angle. It cannot give a general tolerance guarantee.
