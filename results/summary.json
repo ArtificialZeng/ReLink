@@ -1,0 +1,670 @@
+{
+  "public": {
+    "nominal": {
+      "n": 500,
+      "success": 500,
+      "pct": 100.0,
+      "mean_steps": 35.338,
+      "median_steps": 35.0,
+      "max_steps": 65,
+      "mean_final": 0.9678399939167074,
+      "mean_policy_cpu_ms_per_step": 0.16257615031976907,
+      "two_switches": 0,
+      "mean_alarms": 0,
+      "any_fit": 0
+    }
+  },
+  "extra": {
+    "nominal": {
+      "n": 1000,
+      "success": 1000,
+      "pct": 100.0,
+      "mean_steps": 35.26,
+      "median_steps": 35.0,
+      "max_steps": 71,
+      "mean_final": 0.9689923654095377,
+      "mean_policy_cpu_ms_per_step": 0.1612421157118548,
+      "two_switches": 0,
+      "mean_alarms": 0,
+      "any_fit": 0
+    }
+  },
+  "push": {
+    "nominal": {
+      "n": 256,
+      "success": 256,
+      "pct": 100.0,
+      "mean_steps": 34.2109375,
+      "median_steps": 34.0,
+      "max_steps": 70,
+      "mean_final": 0.9707584828305914,
+      "mean_policy_cpu_ms_per_step": 0.16174297784882394,
+      "two_switches": 0,
+      "mean_alarms": 0,
+      "any_fit": 0
+    },
+    "broken": {
+      "n": 256,
+      "success": 17,
+      "pct": 6.640625,
+      "mean_steps": 286.4765625,
+      "median_steps": 300.0,
+      "max_steps": 300,
+      "mean_final": 0.18698958318588363,
+      "mean_policy_cpu_ms_per_step": 0.15608834437808503,
+      "two_switches": 256,
+      "mean_alarms": 0,
+      "any_fit": 0
+    },
+    "relink": {
+      "n": 256,
+      "success": 255,
+      "pct": 99.609375,
+      "mean_steps": 46.546875,
+      "median_steps": 43.0,
+      "max_steps": 300,
+      "mean_final": 0.9646978154867236,
+      "mean_policy_cpu_ms_per_step": 0.2468014434373951,
+      "two_switches": 251,
+      "mean_alarms": 2.203125,
+      "any_fit": 256,
+      "median_relative_error_per_accepted_fit": 1e-06
+    },
+    "placebo": {
+      "n": 256,
+      "success": 256,
+      "pct": 100.0,
+      "mean_steps": 34.2109375,
+      "median_steps": 34.0,
+      "max_steps": 70,
+      "mean_final": 0.9707584828305914,
+      "mean_policy_cpu_ms_per_step": 0.23928453984928066,
+      "two_switches": 0,
+      "mean_alarms": 0,
+      "any_fit": 0
+    },
+    "paired": {
+      "rescue": 238,
+      "regress": 0,
+      "net": 238,
+      "p_exact": 4.527839539413356e-72
+    },
+    "cost": {
+      "rescue": 0,
+      "regress": 0,
+      "net": 0,
+      "p_exact": 1.0
+    }
+  },
+  "fetch": {
+    "nominal": {
+      "n": 256,
+      "success": 256,
+      "pct": 100.0,
+      "mean_steps": 50,
+      "median_steps": 50.0,
+      "max_steps": 50,
+      "mean_final": 0.000286825381551347,
+      "mean_policy_cpu_ms_per_step": 0.036394296874999996,
+      "two_switches": 0,
+      "mean_alarms": 0,
+      "any_fit": 0
+    },
+    "broken": {
+      "n": 256,
+      "success": 8,
+      "pct": 3.125,
+      "mean_steps": 50,
+      "median_steps": 50.0,
+      "max_steps": 50,
+      "mean_final": 0.2576513076807043,
+      "mean_policy_cpu_ms_per_step": 0.035796953125,
+      "two_switches": 256,
+      "mean_alarms": 0,
+      "any_fit": 0
+    },
+    "relink": {
+      "n": 256,
+      "success": 242,
+      "pct": 94.53125,
+      "mean_steps": 50,
+      "median_steps": 50.0,
+      "max_steps": 50,
+      "mean_final": 0.013860168485220618,
+      "mean_policy_cpu_ms_per_step": 0.10964382812500001,
+      "two_switches": 256,
+      "mean_alarms": 2.51171875,
+      "any_fit": 256,
+      "median_relative_error_per_accepted_fit": 0.106248
+    },
+    "placebo": {
+      "n": 256,
+      "success": 255,
+      "pct": 99.609375,
+      "mean_steps": 50,
+      "median_steps": 50.0,
+      "max_steps": 50,
+      "mean_final": 0.0007199357725811014,
+      "mean_policy_cpu_ms_per_step": 0.09578703125,
+      "two_switches": 0,
+      "mean_alarms": 0.140625,
+      "any_fit": 8,
+      "median_relative_error_per_accepted_fit": 0.320608
+    },
+    "paired": {
+      "rescue": 236,
+      "regress": 2,
+      "net": 234,
+      "p_exact": 1.2878081217999468e-67
+    },
+    "cost": {
+      "rescue": 0,
+      "regress": 1,
+      "net": -1,
+      "p_exact": 1.0
+    }
+  },
+  "sawyer": {
+    "nominal": {
+      "n": 500,
+      "success": 494,
+      "pct": 98.8,
+      "mean_steps": 82.94,
+      "median_steps": 74.0,
+      "max_steps": 500,
+      "mean_final": 0.988,
+      "mean_policy_cpu_ms_per_step": 0.06336971304557512,
+      "two_switches": 0,
+      "mean_alarms": 0,
+      "any_fit": 0
+    },
+    "broken": {
+      "n": 500,
+      "success": 23,
+      "pct": 4.6,
+      "mean_steps": 483.902,
+      "median_steps": 500.0,
+      "max_steps": 500,
+      "mean_final": 0.046,
+      "mean_policy_cpu_ms_per_step": 0.06019696963434745,
+      "two_switches": 0,
+      "mean_alarms": 0,
+      "any_fit": 0
+    },
+    "relink": {
+      "n": 500,
+      "success": 488,
+      "pct": 97.6,
+      "mean_steps": 272.258,
+      "median_steps": 263.5,
+      "max_steps": 500,
+      "mean_final": 0.976,
+      "mean_policy_cpu_ms_per_step": 0.06715749032168017,
+      "two_switches": 0,
+      "mean_alarms": 0,
+      "any_fit": 497,
+      "median_relative_error_per_accepted_fit": 0.03835
+    },
+    "placebo": {
+      "n": 500,
+      "success": 493,
+      "pct": 98.6,
+      "mean_steps": 266.32,
+      "median_steps": 261.0,
+      "max_steps": 500,
+      "mean_final": 0.986,
+      "mean_policy_cpu_ms_per_step": 0.06668192400120156,
+      "two_switches": 0,
+      "mean_alarms": 0,
+      "any_fit": 499,
+      "median_relative_error_per_accepted_fit": 0.041117
+    },
+    "paired": {
+      "rescue": 465,
+      "regress": 0,
+      "net": 465
+    },
+    "cost": {
+      "rescue": 2,
+      "regress": 3,
+      "net": -1
+    },
+    "task_bootstrap_95_pp": [
+      89.8,
+      95.6
+    ],
+    "tasks_improved": 50,
+    "perfect_tasks": 43,
+    "tasks_with_success": 50,
+    "tasks": {
+      "assembly-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "basketball-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "bin-picking-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "box-close-v3": [
+        8,
+        1,
+        9,
+        8
+      ],
+      "button-press-topdown-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "button-press-topdown-wall-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "button-press-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "button-press-wall-v3": [
+        9,
+        0,
+        9,
+        9
+      ],
+      "coffee-button-v3": [
+        10,
+        3,
+        10,
+        10
+      ],
+      "coffee-pull-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "coffee-push-v3": [
+        10,
+        1,
+        10,
+        10
+      ],
+      "dial-turn-v3": [
+        10,
+        1,
+        10,
+        10
+      ],
+      "disassemble-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "door-close-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "door-lock-v3": [
+        10,
+        1,
+        9,
+        10
+      ],
+      "door-open-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "door-unlock-v3": [
+        10,
+        1,
+        10,
+        10
+      ],
+      "drawer-close-v3": [
+        10,
+        2,
+        8,
+        10
+      ],
+      "drawer-open-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "faucet-close-v3": [
+        10,
+        1,
+        10,
+        10
+      ],
+      "faucet-open-v3": [
+        10,
+        1,
+        10,
+        10
+      ],
+      "hammer-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "hand-insert-v3": [
+        10,
+        0,
+        10,
+        9
+      ],
+      "handle-press-side-v3": [
+        10,
+        2,
+        10,
+        10
+      ],
+      "handle-press-v3": [
+        10,
+        2,
+        10,
+        10
+      ],
+      "handle-pull-side-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "handle-pull-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "lever-pull-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "peg-insert-side-v3": [
+        10,
+        1,
+        10,
+        10
+      ],
+      "peg-unplug-side-v3": [
+        10,
+        1,
+        10,
+        10
+      ],
+      "pick-out-of-hole-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "pick-place-v3": [
+        10,
+        1,
+        10,
+        10
+      ],
+      "pick-place-wall-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "plate-slide-back-side-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "plate-slide-back-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "plate-slide-side-v3": [
+        10,
+        1,
+        10,
+        10
+      ],
+      "plate-slide-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "push-back-v3": [
+        10,
+        0,
+        5,
+        8
+      ],
+      "push-v3": [
+        10,
+        1,
+        10,
+        10
+      ],
+      "push-wall-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "reach-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "reach-wall-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "shelf-place-v3": [
+        9,
+        0,
+        9,
+        10
+      ],
+      "soccer-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "stick-pull-v3": [
+        9,
+        0,
+        9,
+        9
+      ],
+      "stick-push-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "sweep-into-v3": [
+        9,
+        0,
+        10,
+        10
+      ],
+      "sweep-v3": [
+        10,
+        1,
+        10,
+        10
+      ],
+      "window-close-v3": [
+        10,
+        0,
+        10,
+        10
+      ],
+      "window-open-v3": [
+        10,
+        1,
+        10,
+        10
+      ]
+    }
+  },
+  "secondary": {
+    "plain": {
+      "n": 256,
+      "success": 256,
+      "pct": 100.0,
+      "mean_alarms": 0
+    },
+    "broken": {
+      "n": 256,
+      "success": 16,
+      "pct": 6.25,
+      "mean_alarms": 0
+    },
+    "passive": {
+      "n": 256,
+      "success": 71,
+      "pct": 27.734375,
+      "mean_alarms": 1.8984375
+    },
+    "active": {
+      "n": 256,
+      "success": 249,
+      "pct": 97.265625,
+      "mean_alarms": 2.46875
+    },
+    "oracle": {
+      "n": 256,
+      "success": 256,
+      "pct": 100.0,
+      "mean_alarms": 0
+    },
+    "noise": {
+      "n": 256,
+      "success": 168,
+      "pct": 65.625,
+      "mean_alarms": 8.4296875
+    },
+    "passive_to_active": {
+      "rescue": 179,
+      "regress": 1,
+      "net": 178,
+      "p_exact": 2.362160217415466e-52
+    }
+  },
+  "noise": {
+    "1mm_baseline": {
+      "n": 512,
+      "success": 337,
+      "pct": 65.8203125,
+      "mean_alarms": 8.408203125
+    },
+    "2mm_baseline": {
+      "n": 512,
+      "success": 37,
+      "pct": 7.2265625,
+      "mean_alarms": 10.939453125
+    },
+    "1mm_guard": {
+      "n": 512,
+      "success": 483,
+      "pct": 94.3359375,
+      "mean_alarms": 2.984375
+    },
+    "2mm_guard": {
+      "n": 512,
+      "success": 469,
+      "pct": 91.6015625,
+      "mean_alarms": 3.283203125
+    },
+    "1mm_pair": {
+      "rescue": 161,
+      "regress": 15,
+      "net": 146,
+      "p_exact": 4.584559752988367e-32
+    },
+    "2mm_pair": {
+      "rescue": 434,
+      "regress": 2,
+      "net": 432,
+      "p_exact": 1.0737282397224044e-126
+    }
+  },
+  "blind": {
+    "baseline": {
+      "n": 512,
+      "success": 219,
+      "pct": 42.7734375,
+      "mean_alarms": 7.599609375
+    },
+    "constant": {
+      "n": 512,
+      "success": 415,
+      "pct": 81.0546875,
+      "mean_alarms": 3.484375
+    },
+    "estimated": {
+      "n": 512,
+      "success": 446,
+      "pct": 87.109375,
+      "mean_alarms": 3.365234375
+    },
+    "known": {
+      "n": 512,
+      "success": 463,
+      "pct": 90.4296875,
+      "mean_alarms": 3.060546875
+    },
+    "baseline_to_estimated": {
+      "rescue": 234,
+      "regress": 7,
+      "net": 227,
+      "p_exact": 5.004670281752492e-60
+    },
+    "constant_to_estimated": {
+      "rescue": 50,
+      "regress": 19,
+      "net": 31,
+      "p_exact": 0.00024439701657757496
+    },
+    "known_to_estimated": {
+      "rescue": 11,
+      "regress": 28,
+      "net": -17,
+      "p_exact": 0.009475304279476404
+    },
+    "median_absolute_error_mm": 0.14428794694756344
+  },
+  "episodes": 11180
+}
